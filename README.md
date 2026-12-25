@@ -1,5 +1,5 @@
 # MediMe
-
+Demo Link : <https://medime-jip2.onrender.com/app>
 **A safety-first medical triage and personal health-record platform, built as a MERN stack app.**
 
 MediMe lets a person describe symptoms, attach a medical report, and receive a cautious, structured next step: possible causes to discuss, how urgent it is, precautions, questions for a doctor, report values worth discussing, and nearby care. It keeps a private health timeline so later consultations can notice patterns.
