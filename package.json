@@ -1,0 +1,23 @@
+{
+  "name": "medime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MediMe — a safety-first medical triage and health-record platform (MERN).",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server",
+    "seed": "npm run seed -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

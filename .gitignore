@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# local environment
+.env
+server/.env
+client/.env
+*.local
+
+# builds
+client/dist/
+dist/
+coverage/
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# local test databases / uploads
+ferret-data/
+ferret-state/
+server/uploads/
